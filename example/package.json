@@ -5,8 +5,8 @@
   "version": "0.0.0-example",
   "scripts": {
     "test": "echo \"Error: no test specified\" && exit 1",
-    "build": "esbuild --bundle app.js --loader:.js=jsx --sourcemap=inline --minify > bundle.js",
-    "start": "serve ."
+    "build": "node init && esbuild --bundle app.js --loader:.js=jsx --sourcemap=inline --minify > bundle.js",
+    "start": "node init && serve ."
   },
   "dependencies": {
     "react": "^17.0.2",
